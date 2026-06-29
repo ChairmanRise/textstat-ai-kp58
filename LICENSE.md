@@ -1,4 +1,4 @@
-# 
+# VIP TextStat toolkit. Download and install with no-dependencies and command-line-interface — fast, secure, and easy to use.
 
 
 
